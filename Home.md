@@ -18,7 +18,7 @@ Getting the most out of sensors
   a. trained vibration analytics (ml 진동 분석)은 FFT라는 Fast Fourier Transform을 이용하여 특이 피크갑으로 주파수대(frequency band) 에너지 변화를 측정한다.
 
 ```
-
+:one:
 Reality AI
 1. 센서 데이타의 그래프
 ![multidimensional time waveforms](https://user-images.githubusercontent.com/42961200/73708901-f9a56080-4742-11ea-832d-90418c252e19.png)
@@ -28,3 +28,18 @@ Reality AI
 
 3. Time-waveform data - 상태 변화, 보수 이슈 및 비정상적 작동을 한번에 시각화로 보여 줌.
 ![image](https://user-images.githubusercontent.com/42961200/73709264-ee9f0000-4743-11ea-8f3f-c258e4b86a8d.png)
+
+
+:grey_exclamation:
+- high-sampling rate (연속적 신호로 얻은 이산적인 신호 샘플링 횟수)
+  소리 - 8 - 44kHz <br>
+  가속기 - 25Hz  and up \
+  기타 모든 파형 주파를 가진 데이타 \
+- 압력 및 온도 센서 데이타의 경우 로그기록과 시간특성이 길기 때문에 일반적인 머신러닝 방식은 적용 되지 않는다.
+
+![image](https://user-images.githubusercontent.com/42961200/73713855-375db580-4752-11ea-946c-9c2d8dbbe920.png
+
+![image](https://user-images.githubusercontent.com/42961200/73713889-5a886500-4752-11ea-9d9d-daba0615ab74.png)
+
+![image](https://user-images.githubusercontent.com/42961200/73713909-712ebc00-4752-11ea-9c7a-8c3659e4e30b.png)
+
