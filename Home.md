@@ -35,9 +35,10 @@ Reality AI
   소리 - 8 - 44kHz <br>
   가속기 - 25Hz  and up \
   기타 모든 파형 주파를 가진 데이타 \
+
 - 압력 및 온도 센서 데이타의 경우 로그기록과 시간특성이 길기 때문에 일반적인 머신러닝 방식은 적용 되지 않는다.
 
-![image](https://user-images.githubusercontent.com/42961200/73713855-375db580-4752-11ea-946c-9c2d8dbbe920.png
+![image](https://user-images.githubusercontent.com/42961200/73713855-375db580-4752-11ea-946c-9c2d8dbbe920.png)
 
 ![image](https://user-images.githubusercontent.com/42961200/73713889-5a886500-4752-11ea-9d9d-daba0615ab74.png)
 
