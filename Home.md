@@ -20,4 +20,11 @@ Getting the most out of sensors
 ```
 
 Reality AI
-  
+1. 센서 데이타의 그래프
+![multidimensional time waveforms](https://user-images.githubusercontent.com/42961200/73708901-f9a56080-4742-11ea-832d-90418c252e19.png)
+
+2. FFT 데이타 변경 X: frequency band  Y: intensity
+![image](https://user-images.githubusercontent.com/42961200/73709099-80f2d400-4743-11ea-8b58-634c97b9e009.png)
+
+3. Time-waveform data - 상태 변화, 보수 이슈 및 비정상적 작동을 한번에 시각화로 보여 줌.
+![image](https://user-images.githubusercontent.com/42961200/73709264-ee9f0000-4743-11ea-8f3f-c258e4b86a8d.png)
