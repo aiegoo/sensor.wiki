@@ -44,3 +44,21 @@ Reality AI
 ![image](https://user-images.githubusercontent.com/42961200/73713909-712ebc00-4752-11ea-9c7a-8c3659e4e30b.png)
 
 ![image](https://user-images.githubusercontent.com/42961200/73714089-1d70a280-4753-11ea-888d-0889a7aad60f.png)
+
+---
+
+General methodology [link](https://iopscience.iop.org/article/10.1149/1945-7111/ab67a8)
+
+![image](https://user-images.githubusercontent.com/42961200/73714164-64f72e80-4753-11ea-82d5-57f59efc20bf.png)
+
+
+![image](https://user-images.githubusercontent.com/42961200/73714255-aee01480-4753-11ea-95f6-ae2fdf3c4230.png)
+
+![image](https://user-images.githubusercontent.com/42961200/73714361-fcf51800-4753-11ea-899b-f7eda5ae2e8a.png)
+
+![image](https://user-images.githubusercontent.com/42961200/73714449-404f8680-4754-11ea-8b33-78759e8d8d00.png)
+
+![image](https://user-images.githubusercontent.com/42961200/73714507-5eb58200-4754-11ea-8b71-b9fb0e0b7e17.png)
+
+![image](https://user-images.githubusercontent.com/42961200/73714582-99b7b580-4754-11ea-82a4-5a23a986f8c8.png)
+
