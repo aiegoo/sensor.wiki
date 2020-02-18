@@ -1,0 +1,4 @@
+I'd like to follow the progress of each axis, for changes and eventually the progression in changes to determine as a slant sensor measurement can indicate. (whether the structure is going to fall or collapse during the wind storm)
+This means the post that supports the roof consist of x numbers and the number is zero when calibrated and the data sensor measures any discrepancy happened over the period of time.
+
+From this, we can analyze whether the post or all of posts are leaning toward a certain direction. As this is the wooden structure with pegs attached to each other or to beams, it's natural to move around by wind or vibrations, but it tends to restore the original position. But over times one certain post can have deviating values from others or all of the posts tend to lean toward a certain direction... this is what we can measure and analyze from the dataset. This is the way I see our first sample output
