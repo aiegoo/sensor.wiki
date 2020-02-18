@@ -16,7 +16,7 @@ Location: 문화재 지점 정보 / the target building or structure sensor data
 
 Device: 센서노드 등록정보 / sensor node registration id
 
- ㄴ DeviceData: 센서노드 데이터 / sensor note data
+ ㄴ DeviceData: 센서노드 데이터 / sensor node data
 
     ㄴ DeviceDataDefault: 영점조절값 (기울기센서 설치 후 X,Y축 0으로 보정, 균열센서 설치 후 이격 mm 0으로 보정시의 값) / zero-calibration value (re-calibrate the settings to 0 by adjusting x,y axis value for tilt and crack discrepancy sensors
 
